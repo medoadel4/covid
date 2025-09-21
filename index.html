@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Covid 19 Info</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">covid <span style="color:#007bff;font-weight:bold;">19</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#hero">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About Corona</a></li>
+          <li class="nav-item"><a class="nav-link" href="#transmission">Transmission</a></li>
+          <li class="nav-item"><a class="nav-link" href="#symptoms">Symptoms</a></li>
+          <li class="nav-item"><a class="nav-link" href="#prevention">Prevention</a></li>
+          <li class="nav-item"><a class="nav-link" href="#steps">Steps</a></li>
+          <li class="nav-item"><a class="nav-link" href="#washhands">Wash Hands</a></li>
+          <li class="nav-item"><a class="nav-link" href="#treatment">Treatment</a></li>
+          <li class="nav-item"><a class="nav-link" href="#protect">DO & DON'T</a></li>
+          <li class="nav-item"><a class="nav-link" href="#news">News</a></li>
+          <li class="nav-item"><a class="nav-link" href="#protect-others">Protect Others</a></li>
+        </ul>
+        <button id="darkModeBtn" class="btn btn-dark ms-3">Dark Mode</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Scroll Top Button -->
+  <button id="scrollTopBtn" class="btn btn-primary rounded-circle">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Hero Section -->
+  <section id="hero" class="d-flex align-items-center">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6 text-white">
+          <h1>Corona <span>(COVID-19)</span> Virus</h1>
+          <p>
+            COVID-19 is a new illness that can affect your lungs and airways.<br>
+            Stay safe and follow health instructions.<br>
+            <strong>Last updated:</strong> 2025, Africa/Cairo
+          </p>
+          <div class="row my-5">
+            <div class="col-md-4">
+              <h5>DEATHS</h5>
+              <h2>467,432</h2>
+            </div>
+            <div class="col-md-4">
+              <h5>RECOVERED</h5>
+              <h2>4,556,091</h2>
+            </div>
+            <div class="col-md-4">
+              <h5>WORLDWIDE CASES</h5>
+              <h2>8,949,671</h2>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 text-center">
+          <img src="assets/images/header-a.png" class="img-fluid" alt="Corona Virus">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <img src="assets/images/about.png" class="img-fluid" alt="About">
+        </div>
+        <div class="col-md-6">
+          <h3>ABOUT THE DISEASE</h3>
+          <h1>CORONAVIRUS (COVID-19)</h1>
+          <p>COVID-19 is a new illness that can affect your lungs and airways. It's caused by coronavirus discovered in
+            Wuhan, China.</p>
+          <ul>
+            <li>What you need to know</li>
+            <li><a href="#transmission">How coronavirus spreads</a></li>
+            <li><a href="#symptoms">Symptoms</a></li>
+            <li><a href="#prevention">Protection</a></li>
+            <li><a href="#treatment">Treatment</a></li>
+            <li><a href="#steps">Hand washing steps</a></li>
+            <li><a href="#news">News</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Transmission Section -->
+  <section id="transmission" class="bg-light">
+    <div class="container text-center">
+      <h3>HOW CORONAVIRUS IS SPREAD</h3>
+      <h1>TRANSMISSION OF COVID-19</h1>
+      <p>We do not know exactly how coronavirus spreads. Similar viruses are spread in cough droplets.</p>
+      <div class="row my-5">
+        <div class="col-md-4">
+          <img src="assets/images/spread-a.png" class="img-fluid" alt="">
+          <h6>Person-to-person spread</h6>
+          <p>Spread mainly from close contact with infected people.</p>
+        </div>
+        <div class="col-md-4">
+          <img src="assets/images/spread-b.png" class="img-fluid" alt="">
+          <h6>Touching infected surfaces</h6>
+          <p>Touching surfaces with virus and then touching your face.</p>
+        </div>
+        <div class="col-md-4">
+          <img src="assets/images/spread-c.png" class="img-fluid" alt="">
+          <h6>Droplets from coughs/sneezes</h6>
+          <p>Spread mainly from person to person through droplets.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Symptoms Section -->
+  <section id="symptoms">
+    <div class="container text-center">
+      <h4>WHAT ARE THE SYMPTOMS OF COVID-19?</h4>
+      <h1>SYMPTOMS OF CORONAVIRUS</h1>
+      <p>Common symptoms include fever, tiredness, dry cough, aches, nasal congestion, runny nose, sore throat,
+        diarrhea. Symptoms appear 2-14 days after exposure.</p>
+      <div class="row">
+        <div class="col-md-4">
+          <img src="assets/images/symptom-a.png" class="img-fluid" alt="">
+          <h4>Fever</h4>
+          <p>High fever: feeling hot on chest/back. Appears in 2-10 days if infected.</p>
+        </div>
+        <div class="col-md-4">
+          <img src="assets/images/symptom-b.png" class="img-fluid" alt="">
+          <h4>Cough</h4>
+          <p>Continuous cough: more than 3 episodes in 24 hours.</p>
+        </div>
+        <div class="col-md-4">
+          <img src="assets/images/symptom-c.png" class="img-fluid" alt="">
+          <h4>Shortness of breath</h4>
+          <p>Difficulty breathing occurs in 1 out of 6 cases.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Prevention Section -->
+  <section id="prevention" class="bg-light">
+    <div class="container text-center">
+      <h3>HOW TO PROTECT YOURSELF</h3>
+      <h1>PREVENTION & ADVICE</h1>
+      <p>No vaccine yet. Stay aware and follow WHO/public health guidance.</p>
+      <div class="row mt-4">
+        <div class="col-md-3">
+          <img src="assets/images/advice-a.png" class="img-fluid mb-3" alt="">
+          <h5>Wash your hands frequently</h5>
+          <p>Use alcohol-based hand rub or soap/water for 20 seconds.</p>
+        </div>
+        <div class="col-md-3">
+          <img src="assets/images/advice-b.png" class="img-fluid mb-3" alt="">
+          <h5>Maintain social distancing</h5>
+          <p>Keep at least 1 metre distance from coughing/sneezing people.</p>
+        </div>
+        <div class="col-md-3">
+          <img src="assets/images/advice-c.png" class="img-fluid mb-3" alt="">
+          <h5>Avoid touching face</h5>
+          <p>Hands transfer virus to eyes, nose, mouth.</p>
+        </div>
+        <div class="col-md-3">
+          <img src="assets/images/advice-d.png" class="img-fluid mb-3" alt="">
+          <h5>Practice respiratory hygiene</h5>
+          <p>Cover mouth/nose when coughing/sneezing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Steps Section -->
+  <section id="steps">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-7">
+          <h1>Take steps to protect others</h1>
+          <h4>1: Stay home if sick <p>Except to get medical care.</p>
+          </h4>
+          <h4>2: Cover your mouth/nose <p>Wear facemask when near others.</p>
+          </h4>
+          <h4>3: Clean frequently touched surfaces <p>Use soap/detergent and disinfect daily.</p>
+          </h4>
+          <h4>4: Stay informed <p>Follow local COVID-19 updates.</p>
+          </h4>
+        </div>
+        <div class="col-md-5 text-center">
+          <img src="assets/images/steps.png" class="img-fluid" alt="Steps">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wash Hands Section -->
+  <section id="washhands" class="bg-light text-center">
+    <div class="container">
+      <h3>HOW TO WASH YOUR HANDS PROPERLY</h3>
+      <h1>HAND WASHING STEPS</h1>
+      <div class="row mt-4">
+        <div class="col-md-3">
+          <img src="assets/images/hand-a.png" class="img-fluid" alt="">
+          <p>Apply enough soap to cover all hand surfaces.</p>
+        </div>
+        <div class="col-md-3">
+          <img src="assets/images/hand-b.png" class="img-fluid" alt="">
+          <p>Rub hands palm to palm.</p>
+        </div>
+        <div class="col-md-3">
+          <img src="assets/images/hand-c.png" class="img-fluid" alt="">
+          <p>Rub back of each hand.</p>
+        </div>
+        <div class="col-md-3">
+          <img src="assets/images/hand-d.png" class="img-fluid" alt="">
+          <p>Rub fingertips and thumbs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Treatment Section -->
+  <section id="treatment">
+    <div class="container text-center">
+      <h3>COVID-19 TREATMENT</h3>
+      <h1>WHAT TO DO IF INFECTED</h1>
+      <p>There is no specific treatment. Supportive care is recommended. Consult a doctor if severe symptoms appear.</p>
+    </div>
+  </section>
+
+  <!-- DO & DON'T Section -->
+  <section id="protect" class="bg-light text-center">
+    <div class="container">
+      <h3>DO’S & DON’TS</h3>
+      <h1>PROTECT YOURSELF</h1>
+      <p class="lead mb-4">
+        The best thing you can do now is plan for how you can adapt your daily routine. 
+        Take a few steps to protect yourself such as cleaning your hands often, avoiding close contact, 
+        covering coughs and sneezes, and cleaning daily used surfaces. The best way to prevent illness 
+        is to avoid being exposed to this virus.
+      </p>
+      
+      <div class="row text-start mt-4">
+        <!-- DO Column -->
+        <div class="col-md-6 mb-4">
+          <h4>DO:</h4>
+          <ul class="list-unstyled">
+            <li class="mb-3">
+              <img src="assets/images/dos-a.png" alt="Wash hands" style="width:80px; vertical-align:middle; margin-right:12px;">
+              Wash hands frequently
+            </li>
+            <li class="mb-3">
+              <img src="assets/images/dos-b.png" alt="Social distance" style="width:80px; vertical-align:middle; margin-right:12px;">
+              Maintain social distancing
+            </li>
+            <li class="mb-3">
+              <img src="assets/images/dos-c.png" alt="Avoid close contact" style="width:80px; vertical-align:middle; margin-right:12px;">
+              Avoid close contact
+            </li>
+            <li class="mb-3">
+              <img src="assets/images/dos-d.png" alt="Cover coughs" style="width:80px; vertical-align:middle; margin-right:12px;">
+              Cover coughs and sneezes
+            </li>
+          </ul>
+        </div>
+
+        <!-- DON'T Column -->
+        <div class="col-md-6 mb-4">
+          <h4>DON’T:</h4>
+          <ul class="list-unstyled">
+            <li class="mb-3">
+              <img src="assets/images/donts-a.png" alt="Touch face" style="width:80px; vertical-align:middle; margin-right:12px;">
+              Don’t touch your face with unwashed hands
+            </li>
+            <li class="mb-3">
+              <img src="assets/images/donts-b.png" alt="Go out sick" style="width:80px; vertical-align:middle; margin-right:12px;">
+              Don’t go out if sick
+            </li>
+            <li class="mb-3">
+              <img src="assets/images/donts-c.png" alt="Share items" style="width:80px; vertical-align:middle; margin-right:12px;">
+              Don’t share personal items
+            </li>
+            <li class="mb-3">
+              <img src="assets/images/donts-d.png" alt="Ignore symptoms" style="width:80px; vertical-align:middle; margin-right:12px;">
+              Ignore symptoms
+            </li>
+            <li class="mb-3">
+              <img src="assets/images/donts-e.png" alt="Social distancing" style="width:80px; vertical-align:middle; margin-right:12px;">
+              Social distancing
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+   <!-- Footer & Links -->
+<footer class="bg-dark text-white pt-5 pb-3">
+  <div class="container">
+    <div class="row">
+      <!-- Column 1 -->
+      <div class="col-md-3 mb-4">
+        <h1>c<span style="color: yellowgreen;">vid 19</span></h1>
+        <p>This website provides health information and advice about coronavirus (COVID-19), how to prevent and protect yourself from disease.</p>
+        <p>Learn about the government response to coronavirus on GOV.UK.</p>
+      </div>
+      <!-- Column 2 -->
+      <div class="col-md-3 mb-4">
+        <h2>QUICK LINK</h2>
+        <ul class="list-unstyled">
+          <li><a href="#about">About Corona</a></li>
+          <li><a href="#symptoms">Symptoms</a></li>
+          <li><a href="#prevention">Prevention</a></li>
+          <li><a href="#protect">Protect Yourself</a></li>
+        </ul>
+      </div>
+      <!-- Column 3 -->
+      <div class="col-md-3 mb-4">
+        <h2>HELPFUL LINKS</h2>
+        <ul class="list-unstyled">
+          <li><a href="https://www.who.int" target="_blank">WHO Website</a></li>
+          <li><a href="https://www.cdc.gov" target="_blank">CDC Website</a></li>
+          <li><a href="https://www.nhs.uk" target="_blank">NHS Website</a></li>
+          <li><a href="https://www.health.harvard.edu" target="_blank">Harvard Health</a></li>
+        </ul>
+      </div>
+      <!-- Column 4 -->
+      <div class="col-md-3 mb-4">
+        <h2>IMPORTANT LINKS</h2>
+        <ul class="list-unstyled">
+          <li><a href="#">Healthcare Professionals</a></li>
+          <li><a href="#">Healthcare Facilities</a></li>
+          <li><a href="#">Older Adults & Medical Conditions</a></li>
+          <li><a href="#">Prepare Your Family</a></li>
+        </ul>
+      </div>
+    </div>
+    <hr style="border-color: rgba(255,255,255,0.2);">
+    <p class="text-center text-warning" style="font-size: 20px;">
+      2025 COVID-19. Template Made by eng: <span style="color: yellowgreen;">Mohamed Adel</span>
+    </p>
+    <p class="text-center" style="color: #dcdcdc; font-size: 14px;">
+      Disclaimer: We hope you find the information presented on this website useful. This website is for general information and raising awareness about COVID-19 only. All information is based on WHO, NHS and CDC websites. Verify information from official sources if in doubt.
+    </p>
+  </div>
+</footer>
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- jQuery -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.0/jquery.min.js"></script>
+
+  <!-- Main JS -->
+  <script src="js/main.js"></script>
+</body>
+
+</html>
